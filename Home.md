@@ -1,7 +1,10 @@
 ## Story Board Screen Descriptions
-![UI repo 2- Google Docs-1](https://user-images.githubusercontent.com/63520006/218346857-0b1d2579-d09b-441b-ba10-c9e638d9c1d0.png)
-![UI repo 2- Google Docs-2](https://user-images.githubusercontent.com/63520006/218346860-b480d103-617e-4521-96a7-38e436f05633.png)
-![UI repo 2- Google Docs-3](https://user-images.githubusercontent.com/63520006/218346865-ed2ffa2c-afec-4868-bd95-5023b6c391ee.png)
+![UI repo 3 - Google Docs-1](https://user-images.githubusercontent.com/63520006/218521142-8df71332-8269-41f0-a313-17b4bf876ad9.png)
+![UI repo 3 - Google Docs-2](https://user-images.githubusercontent.com/63520006/218521210-4a747a0d-51df-4b6e-97b4-d5de735ff4d5.png)
+![UI repo 3 - Google Docs-3](https://user-images.githubusercontent.com/63520006/218521235-a0c266cc-0bf0-46ab-a902-8832d5c8ca82.png)
+![UI repo 3 - Google Docs-4](https://user-images.githubusercontent.com/63520006/218521257-0e591723-0bbb-4dd8-a9d1-b95d89b1dea7.png)
 
 ## Story Board Use Case Flows:
+
+
 ![Error Loading Image](https://github.com/CMPUT301W19T09/SkipTheLibrary/blob/master/docs/Images/Storyboard-Mockup.png)
